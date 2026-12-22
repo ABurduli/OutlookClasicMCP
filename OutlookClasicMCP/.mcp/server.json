@@ -1,0 +1,22 @@
+﻿{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "description": "Microsoft Outlook Clasic MCP",
+  "name": "io.github.ABurduli/OutlookClasicMCP",
+  "version": "0.1.0-beta",
+  "packages": [
+    {
+      "registryType": "nuget",
+      "identifier": "<your package ID here>",
+      "version": "0.1.0-beta",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [],
+      "environmentVariables": []
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/ABurduli/OutlookClasicMCP",
+    "source": "github"
+  }
+}
